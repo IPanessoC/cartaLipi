@@ -1,18 +1,61 @@
 :root {
+    --bg-main: #030305;
+    --text-main: #F3F4F6;
+    --text-muted: #9CA3AF;
+    --accent-primary: #A855F7;
+    --accent-secondary: #EC4899;
+    --font-sans: system-ui, -apple-system, sans-serif;
     color-scheme: dark;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
 }
 
 body {
     min-width: 320px;
     min-height: 100vh;
+    overflow-x: hidden;
     background:
         radial-gradient(ellipse at 18% 20%, rgba(111, 40, 155, 0.18), transparent 36rem),
         radial-gradient(ellipse at 82% 78%, rgba(162, 46, 112, 0.12), transparent 34rem),
         var(--bg-main);
+    color: var(--text-main);
+    font-family: var(--font-sans);
+    line-height: 1.6;
+}
+
+.skip-link {
+    position: fixed;
+    top: 1rem;
+    left: 1rem;
+    z-index: 1000;
+    padding: 0.75rem 1rem;
+    transform: translateY(-200%);
+    border-radius: 0.5rem;
+    background: var(--accent-primary);
+    color: #fff;
+}
+
+.skip-link:focus {
+    transform: translateY(0);
 }
 
 #cyber-canvas {
+    position: fixed;
     z-index: 0;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: var(--bg-main);
+    pointer-events: none;
 }
 
 .message-page {

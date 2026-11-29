@@ -1,6 +1,6 @@
-import { MESSAGE } from './content.js';
-import { initBackground } from './background.js';
-import { initTyping } from './typing.js';
+import { TEXTO_MENSAJE } from './texto-mensaje.js';
+import { initBackground } from './fondo-animado.js';
+import { initTyping } from './escritura-terminal.js';
 
 const canvas = document.getElementById('cyber-canvas');
 const typedMessage = document.getElementById('typed-message');
@@ -10,9 +10,9 @@ const replayButton = document.getElementById('replay-message');
 if (canvas instanceof HTMLCanvasElement) initBackground(canvas);
 
 if (typedMessage && accessibleMessage && replayButton) {
-    accessibleMessage.textContent = MESSAGE;
+    accessibleMessage.textContent = TEXTO_MENSAJE;
     initTyping({
-        text: MESSAGE,
+        text: TEXTO_MENSAJE,
         target: typedMessage,
         replayButton,
     });
