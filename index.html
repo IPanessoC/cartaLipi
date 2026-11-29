@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#030305">
+    <meta name="description" content="Un mensaje personal con estilo de terminal.">
+    <title>Un mensaje para ti</title>
+    <link rel="stylesheet" href="./css/base.css">
+    <link rel="stylesheet" href="./css/message-window.css">
+    <script type="module" src="./js/main.js"></script>
+</head>
+<body>
+    <a class="skip-link" href="#message-window">Saltar al mensaje</a>
+    <canvas id="cyber-canvas" aria-hidden="true"></canvas>
+
+    <main class="message-page">
+        <p class="page-eyebrow"><span aria-hidden="true">✦</span> Un mensaje para ti</p>
+        <h1>Algo que quería <span>decirte</span></h1>
+        <p class="page-intro">Abre esta pequeña ventana y tómate un momento.</p>
+
+        <section class="message-window" id="message-window" aria-labelledby="window-title">
+            <header class="window-titlebar">
+                <div class="window-identity">
+                    <span class="window-app-icon" aria-hidden="true">✉</span>
+                    <h2 id="window-title">Mensaje personal — Bloc de notas</h2>
+                </div>
+                <div class="window-controls" aria-hidden="true">
+                    <span class="window-control window-control-minimize">−</span>
+                    <span class="window-control window-control-maximize">□</span>
+                    <span class="window-control window-control-close">×</span>
+                </div>
+            </header>
+
+            <div class="window-toolbar" aria-hidden="true">
+                <span>Archivo</span>
+                <span>Edición</span>
+                <span>Ver</span>
+                <span>Ayuda</span>
+            </div>
+
+            <div class="terminal-panel">
+                <div class="terminal-meta">
+                    <span><i class="status-dot"></i> SESIÓN INICIADA</span>
+                    <span>mensaje.txt</span>
+                </div>
+                <div class="terminal-output">
+                    <span class="terminal-prompt" aria-hidden="true">C:\mensaje&gt;</span> <span class="terminal-text" id="typed-message" aria-hidden="true"></span><span class="terminal-cursor" aria-hidden="true"></span><span class="sr-only" id="message-accessible"></span>
+                </div>
+            </div>
+
+            <footer class="window-statusbar">
+                <span class="status-label"><span class="status-indicator"></span> Conectado</span>
+                <span class="status-hint">Hecho con cariño</span>
+                <button class="replay-button" id="replay-message" type="button" aria-label="Volver a escribir el mensaje">
+                    <span aria-hidden="true">↻</span> Volver a escribir
+                </button>
+            </footer>
+        </section>
+
+        <p class="page-signoff">Gracias por estar aquí <span aria-hidden="true">♡</span></p>
+    </main>
+</body>
+</html>
