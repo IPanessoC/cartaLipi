@@ -1,29 +1,49 @@
 <!doctype html>
 <html lang="es">
+
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#030305">
-    <meta name="description" content="Un mensaje personal con estilo de terminal.">
-    <title>Un mensaje para ti</title>
+    <meta name="description" content="Una pequeña carta para celebrar un gran logro y el comienzo de una nueva etapa.">
+
+    <title>Para mi Lipis — 2026</title>
+
     <link rel="stylesheet" href="./css/estilos-mensaje.css">
     <script type="module" src="./js/iniciar-pagina-mensaje.js"></script>
 </head>
+
 <body>
     <a class="skip-link" href="#message-window">Saltar al mensaje</a>
+
     <canvas id="cyber-canvas" aria-hidden="true"></canvas>
 
     <main class="message-page">
-        <p class="page-eyebrow"><span aria-hidden="true">✦</span> Un mensaje para ti</p>
-        <h1>Algo que quería <span>decirte</span></h1>
-        <p class="page-intro">Abre esta pequeña ventana y tómate un momento.</p>
 
-        <section class="message-window" id="message-window" aria-labelledby="window-title">
+        <p class="page-eyebrow">
+            <span aria-hidden="true">✦</span>
+            Para Lipis, con mucho amor
+            <span aria-hidden="true">✦</span>
+        </p>
+
+        <h1>Un <span>paso</span> a <span>la</span> vez</h1>
+
+        <p class="page-intro">
+            Unas palabritas para celebrar lo que has logrado
+            y todo lo que aún está por venir.
+        </p>
+
+        <section
+            class="message-window"
+            id="message-window"
+            aria-labelledby="window-title"
+        >
             <header class="window-titlebar">
                 <div class="window-identity">
                     <span class="window-app-icon" aria-hidden="true">✉</span>
-                    <h2 id="window-title">Mensaje personal — Bloc de notas</h2>
+                    <h2 id="window-title">Para Lipis — Bloc de notas</h2>
                 </div>
+
                 <div class="window-controls" aria-hidden="true">
                     <span class="window-control window-control-minimize">−</span>
                     <span class="window-control window-control-maximize">□</span>
@@ -39,25 +59,46 @@
             </div>
 
             <div class="terminal-panel">
+
                 <div class="terminal-meta">
-                    <span><i class="status-dot"></i> SESIÓN INICIADA</span>
-                    <span>mensaje.txt</span>
+                    <span>
+                        <i class="status-dot"></i> UPDATE
+                    </span>
+                    <span>para_lipis.txt</span>
                 </div>
+
                 <div class="terminal-output">
-                    <span class="terminal-prompt" aria-hidden="true">C:\mensaje&gt;</span> <span class="terminal-text" id="typed-message" aria-hidden="true"></span><span class="terminal-cursor" aria-hidden="true"></span><span class="sr-only" id="message-accessible"></span>
+                    <span class="terminal-prompt" aria-hidden="true">C:\recuerdos&gt;</span>
+                    <span class="terminal-text" id="typed-message" aria-hidden="true"></span><span class="terminal-cursor" aria-hidden="true"></span><span class="sr-only" id="message-accessible"></span>
                 </div>
+
             </div>
 
             <footer class="window-statusbar">
-                <span class="status-label"><span class="status-indicator"></span> Conectado</span>
-                <span class="status-hint">Hecho con cariño</span>
-                <button class="replay-button" id="replay-message" type="button" aria-label="Volver a escribir el mensaje">
+                <span class="status-label">
+                    <span class="status-indicator"></span> No te olvides de todas las personas que te quieren y apoyan
+                </span>
+
+                <span class="status-hint">Con mucho amor</span>
+
+                <button
+                    class="replay-button"
+                    id="replay-message"
+                    type="button"
+                    aria-label="Volver a escribir el mensaje"
+                >
                     <span aria-hidden="true">↻</span> Volver a escribir
                 </button>
             </footer>
+
         </section>
 
-        <p class="page-signoff">Gracias por estar aquí <span aria-hidden="true">♡</span></p>
+        <p class="page-signoff">
+            Que nunca te falten sueños por cultivar
+            <span aria-hidden="true">♡</span>
+        </p>
+
     </main>
 </body>
+
 </html>
