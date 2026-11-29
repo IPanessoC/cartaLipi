@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#030305">
     <meta name="description" content="Una pequeña carta para celebrar un gran logro y el comienzo de una nueva etapa.">
+    <meta name="robots" content="noindex, nofollow">
 
     <title>Para mi Lipis — 2026</title>
 
@@ -62,12 +63,28 @@
 
                 <div class="terminal-meta">
                     <span>
-                        <i class="status-dot"></i> UPDATE
+                        <i class="status-dot"></i> CARTA CIFRADA
                     </span>
                     <span>para_lipis.txt</span>
                 </div>
 
-                <div class="terminal-output">
+                <form class="login-form" id="login-form">
+                    <label class="login-label" for="access-password">Ingresa la contraseña para abrir la carta</label>
+                    <div class="login-controls">
+                        <input
+                            class="login-input"
+                            id="access-password"
+                            name="password"
+                            type="password"
+                            autocomplete="current-password"
+                            required
+                        >
+                        <button class="login-submit" id="unlock-letter" type="submit">Abrir carta</button>
+                    </div>
+                    <p class="login-status" id="login-status" role="status" aria-live="polite"></p>
+                </form>
+
+                <div class="terminal-output" id="terminal-output" hidden>
                     <span class="terminal-prompt" aria-hidden="true">C:\recuerdos&gt;</span>
                     <span class="terminal-text" id="typed-message" aria-hidden="true"></span><span class="terminal-cursor" aria-hidden="true"></span><span class="sr-only" id="message-accessible"></span>
                 </div>
@@ -86,6 +103,7 @@
                     id="replay-message"
                     type="button"
                     aria-label="Volver a escribir el mensaje"
+                    hidden
                 >
                     <span aria-hidden="true">↻</span> Volver a escribir
                 </button>
